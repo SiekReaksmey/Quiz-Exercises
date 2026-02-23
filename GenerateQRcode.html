@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .container{
+        border: 1.5px solid #ccc;
+        padding: 10px;
+        border-radius: 12px;
+        background-color: rgb(185, 185, 249);
+        width: 20vw;
+    }
+    .txtURL{
+        font-size: 15px;
+        padding: 8px;
+        outline: none;
+        border: 0;
+        border-radius: 20px;
+        margin: 15px 0 20px;
+    }
+    .btnGenerate{
+        border: 1.5px solid #ccc;
+        padding: 10px;
+        border-radius: 12px;
+        background-color: rgb(49, 70, 255);
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+    }
+    .test{
+        display: flex;
+        flex-direction: column;
+    }
+    .img{
+        display: flex;
+        justify-content: center;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="test">
+            <h4>Generate QR Code</h4>
+            <input type="text" class="txtURL" id="linkQR" placeholder="Input URL here...">
+            <div class="img">
+                <img src="" id="imageURL" alt="">
+            </div>
+            <button class="btnGenerate" onclick="generateQR()">Generate QR code</button>
+        </div>
+
+    </div>
+</body>
+<script>
+    let getURL = document.getElementById("linkQR");
+    let imageURLs = document.getElementById("imageURL");
+    function  generateQR(){
+        if(getURL.value.length != ""){
+            setTimeout(() => {
+                imageURLs.src = "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=" + getURL.value.trim();
+                imageURLs.style.paddingBottom = "15px";
+            },1000)
+        }
+    }
+</script>
+</html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
